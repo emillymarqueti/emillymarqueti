@@ -1,4 +1,4 @@
-# Oi! Sou a Emilly 
+# Oi! Eu sou a Emilly 💙
 
 Estudante de Análise e Desenvolvimento de Sistemas, desenvolvendo conhecimentos em aplicações web e programação.
 
