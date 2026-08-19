@@ -1,6 +1,4 @@
-# Oi! Sou a Emilly Marqueti 👋
-
-## Sobre mim
+# Oi! Sou a Emilly 
 
 Estudante de Análise e Desenvolvimento de Sistemas, desenvolvendo conhecimentos em aplicações web e programação.
 
@@ -13,9 +11,6 @@ Atualmente, estou estudando e desenvolvendo projetos utilizando principalmente A
 **Análise e Desenvolvimento de Sistemas**  
 SENAC São Paulo | 2025 - 2027
 
-**Ensino Médio**  
-E.E. Professor Francisco Alves Mourão | 2021 - 2024
-
 ---
 
 ## Tecnologias & Ferramentas
@@ -23,32 +18,34 @@ E.E. Professor Francisco Alves Mourão | 2021 - 2024
 ### Desenvolvimento Web & Programação
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="25"/> HTML
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="25"/> CSS
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="25"/> JavaScript
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="25"/> TypeScript
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="25"/> Angular
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="25"/> Java
 </p>
-
-HTML • CSS • JavaScript • TypeScript • Angular • Java
 
 ### Banco de Dados & Integrações
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="25"/> MySQL
+  &nbsp;&nbsp; • &nbsp;&nbsp; APIs REST &nbsp;&nbsp; • &nbsp;&nbsp; JSON
 </p>
-
-MySQL • APIs REST • JSON
 
 ### Ferramentas
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="25"/> Git
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="25"/> GitHub
+  &nbsp;&nbsp; • &nbsp;&nbsp; Pacote Office
 </p>
-
-Git • GitHub • Pacote Office
 
 ---
 
@@ -62,4 +59,6 @@ Git • GitHub • Pacote Office
 
 ## Contato
 
-📧 emillymarqueti07@gmail.com
+📧 emillymarqueti07@gmail.com  
+💼 [LinkedIn](https://www.linkedin.com/in/emilly-marqueti-dias)  
+
